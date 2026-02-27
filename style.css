@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f1a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: #141427;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #1f1f35;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #8b5cf6;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #8b5cf6;
+}
+
+/* ================= HERO ================= */
+header {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    text-align: center;
+    padding: 120px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #8b5cf6;
+}
+
+header p {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #94a3b8;
+}
+
+.social {
+    margin-top: 25px;
+}
+
+.social a {
+    color: #cbd5e1;
+    font-size: 22px;
+    margin: 0 15px;
+    transition: 0.3s ease;
+}
+
+.social a:hover {
+    color: #8b5cf6;
+    transform: translateY(-5px);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 90px 0;
+}
+
+.section.light {
+    background: #141427;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+    color: #8b5cf6;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    width: 70px;
+    height: 3px;
+    background: #3b82f6;
+    display: block;
+    margin: 12px auto 0;
+}
+
+/* ================= CARDS ================= */
+.card {
+    background: #1a1a2e;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #252545;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 25px rgba(139, 92, 246, 0.2);
+}
+
+.card h3 {
+    color: #3b82f6;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    color: #cbd5e1;
+}
+
+/* ================= PROJECTS ================= */
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.project-card {
+    background: #1a1a2e;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #252545;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+}
+
+.project-card h3 {
+    color: #3b82f6;
+}
+
+.project-card p {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+/* Project Buttons */
+.project-links a {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 15px;
+    background: #3b82f6;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    transition: 0.3s ease;
+}
+
+.project-links a:hover {
+    background: #8b5cf6;
+    transform: translateY(-3px);
+}
+
+/* ================= SKILLS ================= */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills span {
+    background: #252545;
+    color: #8b5cf6;
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: 1px solid #8b5cf6;
+    transition: 0.3s ease;
+}
+
+.skills span:hover {
+    background: #8b5cf6;
+    color: #0f0f1a;
+}
+
+/* ================= LISTS ================= */
+ul {
+    list-style: none;
+    text-align: center;
+}
+
+ul li {
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #141427;
+    text-align: center;
+    padding: 30px;
+    color: #94a3b8;
+    border-top: 1px solid #252545;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .projects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 90%;
+    }
+}
